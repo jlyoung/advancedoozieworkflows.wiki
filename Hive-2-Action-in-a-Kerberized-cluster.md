@@ -90,7 +90,6 @@ On the Oozier server / edge node, create an Oozie workflow directory for this an
 Create a local folder to hold development copies of your Oozie workflow project files
 ```
 [oozie@jyoung-hdp234-1 crime]$ cd ~/
-[oozie@jyoung-hdp234-1 ~]$ mv ooziedemo ooziedemo1
 [oozie@jyoung-hdp234-1 ~]$ mkdir -p ooziedemo/hivedemo/app/lib
 [oozie@jyoung-hdp234-1 ~]$ cd ooziedemo/hivedemo
 ```
