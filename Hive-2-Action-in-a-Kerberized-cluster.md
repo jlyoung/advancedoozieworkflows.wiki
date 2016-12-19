@@ -1,7 +1,7 @@
 # Objective
 Use Oozie's Hive 2 Action to create a workflow which will connect to Hive Serve 2 in a Kerberized environment.
-Execute a Hive query script which will sum the number of crimes in the `crimes` database table for a particular year -- passed in as a parameter `queryYear` in the job.properties file.
-Write the results to a new Hive table -- `crimenumbers`
+Execute a Hive query script which will sum the number of crimes in the `crimes` database table for a particular year - passed in as a parameter `queryYear` in the job.properties file.
+Write the results to a new Hive table - `crimenumbers`
 
 # Procedure
 
