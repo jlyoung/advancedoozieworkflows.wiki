@@ -1,6 +1,8 @@
 # Objective
 Loop over a list of primary crime types ("THEFT", "STALKING", "GAMBLING", "DOMESTIC VIOLENCE").
-For each crime type, query hive, get the sum of that primary crime type from the crime table, insert the sum into a new table (crimespertype)
+For each crime type, query hive, get the sum of that primary crime type from the crime table, insert the sum into a new table (crimespertype).
+
+This demo uses the [oozieloop](https://github.com/jeremybeard/oozieloop) project written by [Jeremy Beard](https://github.com/jeremybeard) in order to emulate looping in Oozie via sub-workflows.  Please see the [oozieloop](https://github.com/jeremybeard/oozieloop) project home page for a detailed explanation of how it works:  [https://github.com/jeremybeard/oozieloop](https://github.com/jeremybeard/oozieloop)
 
 # Procedure
 Install git if it doesn't already exist
