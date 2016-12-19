@@ -16,7 +16,7 @@ Authenticate to the KDC using the oozie service account kerberos keytab
 [oozie@jyoung-hdp234-1 ~]$ kinit -kt /etc/security/keytabs/oozie.service.keytab oozie/jyoung-hdp234-1.openstacklocal@EXAMPLE.COM
 ```
 
-Download the City of Chicago crime data in CSV form.
+Download the [City of Chicago crime data](https://data.cityofchicago.org/view/5cd6-ry5g) in CSV form.
 ```
 [oozie@jyoung-hdp234-1 ~]$ mkdir -p /tmp/crime
 [oozie@jyoung-hdp234-1 ~]$ cd /tmp/crime
