@@ -1,6 +1,6 @@
 # Objective
 Loop over a list of primary crime types ("THEFT", "STALKING", "GAMBLING", "DOMESTIC VIOLENCE").
-For each crime type, query hive, get the sum of that primary crime type from the crime table, insert the sum into a new table (primarycrimetypesums)
+For each crime type, query hive, get the sum of that primary crime type from the crime table, insert the sum into a new table (crimespertype)
 
 # Procedure
 Install git if it doesn't already exist
