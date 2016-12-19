@@ -1,0 +1,7 @@
+# Advanced Oozie Workflows
+
+Here I have created a series of demos to highlight workflows that cover examples of using:
+* Hive 2 Action in a Kerberized cluster
+* Jeremy Beard's oozieloop project to simulate looping with sub-workflows
+* Decision nodes to simulate conditional operators (if-then-else)
+* Coordinators to execute an action on the existence of a file
