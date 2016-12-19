@@ -4,7 +4,7 @@ For each crime type, query hive, get the sum of that primary crime type from the
 
 This demo uses the [oozieloop](https://github.com/jeremybeard/oozieloop) project written by [Jeremy Beard](https://github.com/jeremybeard) in order to emulate looping in Oozie via sub-workflows.  Please see the [oozieloop](https://github.com/jeremybeard/oozieloop) project home page for a detailed explanation of how it works:  [https://github.com/jeremybeard/oozieloop](https://github.com/jeremybeard/oozieloop)
 
-**IMPORTANT!:** This demo requires the `crime` database table exists in Hive as created in the first exercise:
+**IMPORTANT!:** This demo requires the `crime` database table existing in Hive as created in the first exercise:
 [Hive-2-Action-in-a-Kerberized-cluster](https://github.com/jlyoung/advancedoozieworkflows/wiki/Hive-2-Action-in-a-Kerberized-cluster)
 
 # Procedure
