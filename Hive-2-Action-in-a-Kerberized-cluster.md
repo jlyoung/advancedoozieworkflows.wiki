@@ -6,12 +6,17 @@
 
 Log into the edge server containing the Oozie client.
 Change users to the oozie user.
+```
 [root@jyoung-hdp234-1 ~]# su - oozie
+```
 
 Authenticate to the KDC using the oozie service account kerberos keytab
+```
 [oozie@jyoung-hdp234-1 ~]$ kinit -kt /etc/security/keytabs/oozie.service.keytab oozie/jyoung-hdp234-1.openstacklocal@EXAMPLE.COM
+```
 
 Download the City of Chicago crime data in CSV form.
+```
 [oozie@jyoung-hdp234-1 ~]$ mkdir -p /tmp/crime
 [oozie@jyoung-hdp234-1 ~]$ cd /tmp/crime
 [oozie@jyoung-hdp234-1 crime]$ curl -o crime -L https://data.cityofchicago.org/api/views/ijzp-q8t2/rows.csv?accessType=DOWNLOAD
