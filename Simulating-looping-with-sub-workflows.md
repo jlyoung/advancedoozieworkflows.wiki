@@ -8,7 +8,7 @@ This demo uses the [oozieloop](https://github.com/jeremybeard/oozieloop) project
 [Hive-2-Action-in-a-Kerberized-cluster](https://github.com/jlyoung/advancedoozieworkflows/wiki/Hive-2-Action-in-a-Kerberized-cluster)
 
 # Procedure
-Install git if it doesn't already exist
+On an edge node containing the oozie client, install git if it doesn't already exist
 ```
 [root@jyoung-hdp234-1 ~]# yum install git-all
 ```
