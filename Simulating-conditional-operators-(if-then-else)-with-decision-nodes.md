@@ -119,7 +119,7 @@ EOF
 Create the `workflow.xml` which will use the decision node to execute a particular Hive DDL script on Hive Server 2 based on whether the `fileType` variable equals `tsv` or `csv`.  We're running Hive in a Kerberized environment so we include a [credentials](https://oozie.apache.org/docs/4.2.0/DG_ActionAuthentication.html) section at the top to ensure Oozie's delegation token is issued and used by Hive.
 ```
 [oozie@jyoung-hdp234-1 decisiondemo]$ cat << 'EOF' > workflow.xml
-<workflow-app name="loop_sumcrimetypes" xmlns="uri:oozie:workflow:0.4">
+<workflow-app name="decisionexample" xmlns="uri:oozie:workflow:0.4">
     <global>
         <job-tracker>${jobTracker}</job-tracker>
         <name-node>${nameNode}</name-node>
