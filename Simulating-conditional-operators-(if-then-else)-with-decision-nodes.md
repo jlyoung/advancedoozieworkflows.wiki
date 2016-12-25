@@ -189,7 +189,7 @@ job: 0000101-161213015814745-oozie-oozi-W
 ```
 Watch the job info and progress
 ```
-[oozie@jyoung-hdp234-1 decisiondemo]$ watch -d "oozie job -info job: 0000101-161213015814745-oozie-oozi-W"
+[oozie@jyoung-hdp234-1 decisiondemo]$ watch -d "oozie job -info 0000101-161213015814745-oozie-oozi-W"
 ```
 
 # Verification
