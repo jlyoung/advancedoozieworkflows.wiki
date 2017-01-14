@@ -4,7 +4,7 @@ Instead I use a shell script and Oozie shell action to read a randomly selected 
 That comma separated row of data dynamically populates the loop_list variable.
 The loop_list is iterated over by the oozieloop project's loop.xml file.
 For each element in the loop_list, a separate sub-workflow is called and a new file with that element's value as the filename is created in HDFS.
-In my demo, I do not modify Jeremy Beard's oozieloop xml files other than replacing occurrences of "/your/path/to/" with "${wfDir}".
+In my demo, I do not modify Jeremy Beard's oozieloop xml files other than replacing occurrences of */your/path/to/* with *${wfDir}*.
 
 Getting a fresh copy of the [oozieloop](https://github.com/jeremybeard/oozieloop) project:
 
