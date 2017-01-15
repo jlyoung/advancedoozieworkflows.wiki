@@ -37,7 +37,7 @@ row9col1,row9col2,row9col3,row9col4
 row10col1,row10col2,row10col3,row10col4
 ```
 
-`select_random_row_list.sh` - The shell script that will randomly select a row from data.csv and output it as "loop_list=<row contents>"
+`select_random_row_list.sh` - The shell script that will randomly select a row from data.csv and output it as *loop_list=&lt;row contents&gt;*
 
 ```
 #!/usr/bin/env bash
